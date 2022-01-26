@@ -1,3 +1,5 @@
+entre el <y el ? no hay separación pero no se ve en la wiki si lo pongo junto
+
 < ?php
 
 $a = 34;
