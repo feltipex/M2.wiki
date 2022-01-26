@@ -1,4 +1,4 @@
-entre el < y el ? no hay separación pero no se ve en la wiki si lo pongo junto
+**entre el < y el ? no hay separación pero no se ve en la wiki si lo pongo junto**
 
 < ?php
 
@@ -14,7 +14,7 @@ echo "El preu net és de $a €, i amb el $b % d'IVA, són $ab";
 
 -------------------------------------------------------
 
-<?php
+< ?php
 
     $nom_de_dia = array("Dilluns", "Dimarts", "Dimecres", "Dijous", "Divendres", "Dissabte", "Diumenge");
 
